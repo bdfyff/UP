@@ -1,0 +1,10 @@
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\bin\Debug\DiplodokVetClinic.exe.config
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\bin\Debug\DiplodokVetClinic.exe
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\bin\Debug\DiplodokVetClinic.pdb
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.csproj.AssemblyReference.cache
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.Properties.Resources.resources
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.csproj.GenerateResource.cache
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.csproj.CoreCompileInputs.cache
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.exe
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.pdb
+C:\Users\bdfy\Documents\DiplodokVetClinic\DiplodokVetClinic\obj\Debug\DiplodokVetClinic.exe.config
